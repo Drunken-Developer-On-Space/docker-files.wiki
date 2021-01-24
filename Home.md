@@ -9,3 +9,6 @@ Welcome to the docker-files wiki!
 - grafana
 - influx
 - mysql
+
+
+* 그냥 이미지쓰지말고 FROM alpine 으로 해야함
